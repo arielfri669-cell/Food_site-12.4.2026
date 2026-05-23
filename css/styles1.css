@@ -1,0 +1,123 @@
+/* styles.css */
+
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f5f5f5;
+  direction: rtl;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+#recipesDiv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.recipe-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+  width: 180px;
+}
+
+.recipe-card img {
+  width: 100%;
+}
+
+button {
+  margin-top: 5px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.meal-details button {
+  /* margin-bottom: 15px; */
+  margin-top: 30px;
+  background: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+
+}
+
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.loader {
+  border: 4px solid #eee;
+  border-top: 4px solid #333;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+  margin: 10px auto;
+}
+
+#categoryCounter {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.category-box {
+  width: 260px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.category-box h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+}
+
+.category-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.category-row:last-child {
+  border-bottom: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.meal-details {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  max-width: 600px;
+}
+
+.meal-details img {
+  width: 100%;
+  max-width: 300px;
+}
+
+.meal-details h2 {
+  margin-top: 10px;
+}
